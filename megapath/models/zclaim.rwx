@@ -1,0 +1,15 @@
+#TechnoZeus
+ModelBegin
+ ClumpBegin
+  Surface .56 .3 0
+  Color .15 .21 .2
+  Vertex -.5 0 .5 UV 0 0
+  Vertex .5 0 .5 UV 5 0
+  Vertex .5 0 -.5 UV 5 5
+  Vertex -.5 0 -.5 UV 0 5
+  Quad 4 3 2 1
+  Texture null
+  TextureModes Foreshorten 
+  Quad 1 2 3 4
+ ClumpEnd
+ModelEnd

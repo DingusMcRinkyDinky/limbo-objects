@@ -1,0 +1,7017 @@
+# animation registry version 0.3
+version 3                               # keep this around 
+ 
+# 
+# The sequences are implicitly numbered 
+# based on their order of declaration! 
+# 
+
+
+avatar 
+  name=Tourist Male
+  geometry=sile_maletourist.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Tourist Female
+  geometry=sile_femaletourist.x
+  autolook
+  beginimp 
+    walk=55_04_walk
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar
+name=Female
+endavatar
+
+avatar 
+  name=Abby
+  geometry=sile_abby.x
+  autolook 
+  beginimp 
+    walk=fl_fforward
+    wait=wait01t
+    endwait=wait01t
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Beatrix
+  geometry=sile_beatrix.x
+  autolook 
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf16
+    endwait=tvstwaitfemf07
+    idle=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Camila
+  geometry=sile_camila.x
+  autolook
+  beginimp 
+    walk=fl_fforward
+    wait=twaitf_eye
+    endwait=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Carmen 1
+  geometry=sile_carmen1.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf04
+    endwait=tvstwaitfemf06
+    idle=tvstwaitfemf05
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Carmen 2
+  geometry=sile_carmen2.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf04
+    endwait=tvstwaitfemf06
+    idle=tvstwaitfemf05
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Daisy
+  geometry=sile_daisy.x
+  autolook
+  beginimp 
+    walk=tsexywalk3
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Elaine
+  geometry=sile_elaine.x
+  autolook
+  beginimp 
+    walk=fl_mtforward
+    wait=twaitf_eye
+    endwait=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Felicia 1
+  geometry=sile_felicia1.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Felicia 2
+  geometry=sile_felicia2.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Hillary 1
+  geometry=sile_hillary1.x
+  autolook
+  beginimp 
+    walk=fl_fforward
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Hillary 2
+  geometry=sile_hillary2.x
+  autolook
+  beginimp 
+    walk=fl_fforward
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Hillary 3
+  geometry=sile_hillary3.x
+  autolook
+  beginimp 
+    walk=fl_fforward
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Jenny
+  geometry=sile_jenny.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Julia
+  geometry=sile_julia.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Kitti 1
+  geometry=sile_kitti1.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Kitti 2
+  geometry=sile_kitti2.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Lesy 1
+  geometry=sile_lesy1.x
+  autolook
+  beginimp 
+    walk=sailor_walk
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=t_htrun125
+    fly=t_avflyht02
+        hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=t_avflyht02
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Lesy 2
+  geometry=sile_lesy2.x
+  autolook
+  beginimp 
+    walk=sailor_walk
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=t_htrun125
+    fly=t_avflyht02
+        hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=t_avflyht02
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Lorie
+  geometry=sile_lorie.x
+  autolook
+  beginimp 
+    walk=tsexywalk3
+    wait=twaitf_eye-kr
+    endwait=twaitf_end-kr
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover-kr
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Marcie 1
+  geometry=sile_marcie1.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf16
+    endwait=tvstwaitfemf07
+    idle=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Marcie 2
+  geometry=sile_marcie2.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf16
+    endwait=tvstwaitfemf07
+    idle=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Mona 1
+  geometry=sile_mona1.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf21
+    endwait=tvstwaitfemf05
+    idle=tvstwaitfemf12
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Mona 2
+  geometry=sile_mona2.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf21
+    endwait=tvstwaitfemf05
+    idle=tvstwaitfemf12
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Mona 3
+  geometry=sile_mona3.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf21
+    endwait=tvstwaitfemf05
+    idle=tvstwaitfemf12
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Mona 4
+  geometry=sile_mona4.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf21
+    endwait=tvstwaitfemf05
+    idle=tvstwaitfemf12
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Olivia 1
+  geometry=sile_olivia1.x
+  autolook
+  beginimp 
+    walk=fl_fforward
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Olivia 2
+  geometry=sile_olivia2.x
+  autolook
+  beginimp 
+    walk=fl_fforward
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Otilia
+  geometry=sile_otilia.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Pamela 1
+  geometry=sile_pamela1.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Pamela 2
+  geometry=sile_pamela2.x
+  autolook
+  beginimp 
+    walk=sailor_walk
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=t_htrun125
+    fly=t_avflyht02
+        hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=t_avflyht02
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Patricia 1
+  geometry=sile_patricia1.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf16
+    endwait=tvstwaitfemf07
+    idle=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Patricia 2
+  geometry=sile_patricia2.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf16
+    endwait=tvstwaitfemf07
+    idle=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Patricia 3
+  geometry=sile_patricia3.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=tvstwaitfemf16
+    endwait=tvstwaitfemf07
+    idle=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Rozi 1
+  geometry=sile_rozi1.x
+  autolook
+  beginimp 
+    walk=tsexywalk3
+    wait=twaitf_eye-kr
+    endwait=twaitf_end-kr
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover-kr
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Rozi 2
+  geometry=sile_rozi2.x
+  autolook
+  beginimp 
+    walk=tsexywalk3
+    wait=twaitf_eye-kr
+    endwait=twaitf_end-kr
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover-kr
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Rozi 3
+  geometry=sile_rozi3.x
+  autolook
+  beginimp 
+    walk=tsexywalk3
+    wait=twaitf_eye-kr
+    endwait=twaitf_end-kr
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover-kr
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Rozi 4
+  geometry=sile_rozi4.x
+  autolook
+  beginimp 
+    walk=tsexywalk3
+    wait=twaitf_eye-kr
+    endwait=twaitf_end-kr
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover-kr
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Sophie
+  geometry=sile_sophie.x
+  autolook 
+   beginimp  
+    walk=10_04_walk
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=09_02_run
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=StyleCat
+  geometry=sile_stylecat.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Tamara
+  geometry=sile_tamara.x
+  autolook
+  beginimp 
+    walk=tsexywalk3
+    wait=twaitf_eye
+    endwait=twait1
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Tori 1
+  geometry=sile_tori1.x
+  autolook
+  beginimp
+    walk=fl_fforward
+    wait=tvstwaitfemf14
+    endwait=tvstwaitfemf16
+    idle=tvstwaitfemf08
+    run=fl_ffastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Tori 2
+  geometry=sile_tori2.x
+  autolook
+  beginimp 
+    walk=fl_fforward
+    wait=tvstwaitfemf14
+    endwait=tvstwaitfemf16
+    idle=tvstwaitfemf08
+    run=t_htrun125
+    fly=t_avflyht02
+        hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    warp=t_avflyht02
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Veronica
+  geometry=sile_veronica.x
+  autolook
+  beginimp 
+    walk=tsexywalk3
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Victoria
+  geometry=sile_victoria.x
+  autolook
+  beginimp 
+    walk=55_04_walk
+    wait=twaitf_eye
+    endwait=twait1
+    run=09_01_run
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Wendy
+  geometry=sile_wendy.x
+  autolook
+   beginimp  
+    walk=16_21_walk
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=tsexyrun1
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Wilma
+  geometry=sile_wilma.x
+  autolook
+  beginimp 
+    walk=55_04_walk
+    wait=twaitf_eye
+    endwait=twait1
+    run=09_01_run
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Yana
+  geometry=sile_yana.x
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar
+name=Male
+endavatar
+
+avatar 
+  name=Anton 1
+  geometry=sile_anton1.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Anton 2
+  geometry=sile_anton2.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Christopher 1
+  geometry=sile_christopher1.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1    
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Christopher 2
+  geometry=sile_christopher2.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1    
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Christopher_suit
+  geometry=sile_christophersuit.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Eddy
+  geometry=sile_eddy.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Elwin 1
+  geometry=sile_elwin1.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Elwin 2
+  geometry=sile_elwin2.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Elwin 3
+  geometry=sile_elwin3.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Garry 1
+  geometry=sile_garry1.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+   endexp 
+endavatar
+
+avatar 
+  name=Garry 2
+  geometry=sile_garry2.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1    
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Garry 3
+  geometry=sile_garry3.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1    
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Harris
+  geometry=sile_harris.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Ivan_shorts
+  geometry=sile_ivanshort.x
+  autolook
+  beginimp 
+    walk=fl_mforward
+    wait=twait0
+    endwait=twait0
+    run=fl_mfastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1    
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Ivan_sport
+  geometry=sile_ivansport.x
+  autolook
+  beginimp 
+    walk=fl_mforward
+    wait=twait0
+    endwait=twait0
+    run=fl_mfastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1    
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Ivan_suit
+  geometry=sile_ivansuit.x
+  autolook
+  beginimp 
+    walk=fl_mforward
+    wait=twait0
+    endwait=twait0
+    run=fl_mfastforward
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Leandro
+  geometry=sile_leandro.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Linkin
+  geometry=sile_linkin.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Marcelo
+  geometry=sile_marcelo.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Oleg 1
+  geometry=sile_oleg1.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Oleg 2
+  geometry=sile_oleg2.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Oliver
+  geometry=sile_oliver.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Orlando
+  geometry=sile_orlando.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Rayford
+  geometry=sile_rayford.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Rico
+  geometry=sile_rico.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Stevie 1
+  geometry=sile_stevie1.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Stevie 2
+  geometry=sile_stevie2.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Taylor
+  geometry=sile_taylor.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Trevor_papua
+  geometry=sile_trevor_papua.x
+  autolook
+  beginimp 
+    walk=obl_walk1
+    wait=komandir
+    endwait=komandir
+    run=obl_run1
+    fly=tfly1
+    hover=st_hover
+    swim=st_swim
+    float=st_float
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=obl_idleguard
+    warp=tfly1    
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+    razmin=st_razmin
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Trevor 1
+  geometry=sile_trevor1.x
+  autolook
+  beginimp 
+    walk=fl_mforward
+    wait=st_wait
+    endwait=st_endwait
+    run=fl_mfastforward
+    fly=tfly1
+    hover=st_hover
+    swim=st_swim
+    float=st_float
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=st_idle
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+  razmin=st_razmin
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Trevor 2
+  geometry=sile_trevor2.x
+  autolook
+  beginimp 
+    walk=obl_walk1
+    wait=komandir
+    endwait=komandir
+    run=obl_run1
+    fly=tfly1
+    hover=st_hover
+    swim=st_swim
+    float=st_float
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=obl_idleguard
+    warp=tfly1    
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+    razmin=st_razmin
+group=
+
+   endexp 
+endavatar
+
+avatar 
+  name=Viktor
+  geometry=sile_viktor.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Vincent
+  geometry=sile_vincent.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Vodoley 1
+  geometry=sile_vodoley1.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Vodoley 2
+  geometry=sile_vodoley2.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1    
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+   endexp 
+endavatar
+
+avatar 
+  name=Walter
+  geometry=sile_walter.x
+  autolook
+  beginimp 
+    walk=sim2m_walk01
+    wait=twait0
+    endwait=twait0
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim2
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait0
+    warp=tfly1
+  endimp  
+  beginexp
+hi=privet3
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+
+   endexp 
+endavatar
+
+
+avatar
+name=Sailormoon
+endavatar
+
+avatar 
+  name=Sailormoon 1
+  geometry=sile_sailor1.assbin
+  autolook
+  beginimp 
+    walk=twalk00
+    wait=twaitf_eye
+    endwait=twaitf_end
+    run=sim2_run02
+    fly=tfly1
+    hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=twait1
+    warp=tfly1
+  endimp  
+  beginexp
+  hi=privet1
+group=Club
+danc2=obl_danc_2m
+danc3=obl_danc_3m
+danc5=obl_danc_5m
+danc7=obl_danc_7m
+danc8=obl_danc_8m
+danc13=obl_danc_13m
+group=Dance
+danc_aero=obl_danc_aerom
+dance_alizee=obl_dance_alizeem
+dance_oriz=obl_dance_orizm
+dance_seph1=obl_dance_seph1m
+dance_d1=obl_dance_d1m
+dance_h180=obl_dance_h180m
+dance_w2=obl_dance_w2m
+group=Dance2
+dance_round2=obl_dance_round2m
+dance_tulup=obl_dance_tulupm
+sexy_lap1=obl_sexy_lap1m
+sing_sv1=obl_sing_sv1m
+group=Disco
+dance_d6=obl_dance_d6m
+dance_n01=obl_dance_n01m
+dance_n10=obl_dance_n10m
+dance_n11=obl_dance_n11m
+dance_n14=obl_dance_n14m
+group=Dance3
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  danc5=aw4d_tath030b
+  danc8=avatar_dance1_8z
+  danc9=t5sensualht
+  danc_lamb1=tdanc_lamb1
+group=Others
+  box1=14_01_box
+  box2=15_13_box
+ kungfu=fl_f3kungfu
+ robot=fl_f3robot
+  twirl=ttwirl1
+  gor=120_02_gorilla
+group=
+  sexy_twait=sexy_twait
+   lady_wait1=tlady_wait1
+   endexp 
+endavatar
+
+avatar 
+  name=Sailormoon 2
+  geometry=sile_sailor2.assbin
+  autolook
+  beginimp 
+    walk=sailor_walk
+    wait=tvstwaitfemhtbf07b
+    endwait=tvstwaitfemhtbf07b
+    run=t_htrun125
+    fly=t_avflyht02
+        hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=tvstwaitfemhtbf10
+    warp=t_avflyht02
+  endimp  
+  beginexp
+  hi=privet1
+group=Club
+danc2=obl_danc_2
+danc2a=obl_danc_2a
+danc3=obl_danc_3
+danc7=obl_danc_7
+danc8=obl_danc_8
+danc13=obl_danc_13
+group=Dance
+danc_aero=obl_danc_aero
+dance_alizee=obl_dance_alizee
+dance_oriz=obl_dance_oriz
+dance_seph1=obl_dance_seph1
+dance_sexy1=obl_dance_sexy1
+dance_d1=obl_dance_d1
+dance_h180=obl_dance_h180
+dance_w2=obl_dance_w2
+group=Dance2
+dance_kick=obl_dance_kick
+dance_round=obl_dance_round
+dance_round2=obl_dance_round2
+dance_ru=obl_dance_ru
+dance_tulup=obl_dance_tulup
+sexy_lap1=obl_sexy_lap1
+sing_sv1=obl_sing_sv1
+group=Disco
+dance_c1=obl_dance_c1
+dance_d6=obl_dance_d6
+dance_n01=obl_dance_n01
+dance_n04=obl_dance_n04
+dance_n10=obl_dance_n10
+dance_n11=obl_dance_n11
+dance_n14=obl_dance_n14
+group=Others
+kungfu=fl_f3kungfu
+robot=fl_f3robot
+group=
+  twirl=ttwirl1
+    danc8=avatar_dance1_8z
+    danc9=t5sensualht
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  hi1=privet_turn-3d
+  box1=14_01_box
+  box2=15_13_box
+  sexy_twait=sexy_twait
+  dance1=tdance1
+  danc_lamb1=tdanc_lamb1
+  danc5=aw4d_tath030b
+  makarena=tmamacarenahtybf
+  gor=120_02_gorilla
+  parkur=90_29_sqsnce
+   lady_wait1=tlady_wait1
+     88_02=88_02
+   endexp 
+endavatar
+
+avatar 
+  name=Sailormoon 3
+  geometry=sile_sailor3.assbin
+  autolook
+  beginimp 
+    walk=sailor_walk
+    wait=tvstwaitfemhtbf07b
+    endwait=tvstwaitfemhtbf07b
+    run=t_htrun125
+    fly=t_avflyht02
+        hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=tvstwaitfemhtbf10
+    warp=t_avflyht02
+  endimp  
+  beginexp
+  hi=privet1
+group=Club
+danc2=obl_danc_2
+danc2a=obl_danc_2a
+danc3=obl_danc_3
+danc7=obl_danc_7
+danc8=obl_danc_8
+danc13=obl_danc_13
+group=Dance
+danc_aero=obl_danc_aero
+dance_alizee=obl_dance_alizee
+dance_oriz=obl_dance_oriz
+dance_seph1=obl_dance_seph1
+dance_sexy1=obl_dance_sexy1
+dance_d1=obl_dance_d1
+dance_h180=obl_dance_h180
+dance_w2=obl_dance_w2
+group=Dance2
+dance_kick=obl_dance_kick
+dance_round=obl_dance_round
+dance_round2=obl_dance_round2
+dance_ru=obl_dance_ru
+dance_tulup=obl_dance_tulup
+sexy_lap1=obl_sexy_lap1
+sing_sv1=obl_sing_sv1
+group=Disco
+dance_c1=obl_dance_c1
+dance_d6=obl_dance_d6
+dance_n01=obl_dance_n01
+dance_n04=obl_dance_n04
+dance_n10=obl_dance_n10
+dance_n11=obl_dance_n11
+dance_n14=obl_dance_n14
+group=Others
+kungfu=fl_f3kungfu
+robot=fl_f3robot
+group=
+  twirl=ttwirl1
+    danc8=avatar_dance1_8z
+    danc9=t5sensualht
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  hi1=privet_turn-3d
+  box1=14_01_box
+  box2=15_13_box
+  sexy_twait=sexy_twait
+  dance1=tdance1
+  danc_lamb1=tdanc_lamb1
+  danc5=aw4d_tath030b
+  makarena=tmamacarenahtybf
+  gor=120_02_gorilla
+  parkur=90_29_sqsnce
+   lady_wait1=tlady_wait1
+     88_02=88_02
+   endexp 
+endavatar
+
+avatar 
+  name=Sailormoon 4
+  geometry=sile_sailor4.assbin
+  autolook
+  beginimp 
+    walk=sailor_walk
+    wait=tvstwaitfemhtbf07b
+    endwait=tvstwaitfemhtbf07b
+    run=t_htrun125
+    fly=t_avflyht02
+        hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=tvstwaitfemhtbf10
+    warp=t_avflyht02
+  endimp  
+  beginexp
+  hi=privet1
+group=Club
+danc2=obl_danc_2
+danc2a=obl_danc_2a
+danc3=obl_danc_3
+danc7=obl_danc_7
+danc8=obl_danc_8
+danc13=obl_danc_13
+group=Dance
+danc_aero=obl_danc_aero
+dance_alizee=obl_dance_alizee
+dance_oriz=obl_dance_oriz
+dance_seph1=obl_dance_seph1
+dance_sexy1=obl_dance_sexy1
+dance_d1=obl_dance_d1
+dance_h180=obl_dance_h180
+dance_w2=obl_dance_w2
+group=Dance2
+dance_kick=obl_dance_kick
+dance_round=obl_dance_round
+dance_round2=obl_dance_round2
+dance_ru=obl_dance_ru
+dance_tulup=obl_dance_tulup
+sexy_lap1=obl_sexy_lap1
+sing_sv1=obl_sing_sv1
+group=Disco
+dance_c1=obl_dance_c1
+dance_d6=obl_dance_d6
+dance_n01=obl_dance_n01
+dance_n04=obl_dance_n04
+dance_n10=obl_dance_n10
+dance_n11=obl_dance_n11
+dance_n14=obl_dance_n14
+group=Others
+kungfu=fl_f3kungfu
+robot=fl_f3robot
+group=
+  twirl=ttwirl1
+    danc8=avatar_dance1_8z
+    danc9=t5sensualht
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  hi1=privet_turn-3d
+  box1=14_01_box
+  box2=15_13_box
+  sexy_twait=sexy_twait
+  dance1=tdance1
+  danc_lamb1=tdanc_lamb1
+  danc5=aw4d_tath030b
+  makarena=tmamacarenahtybf
+  gor=120_02_gorilla
+  parkur=90_29_sqsnce
+   lady_wait1=tlady_wait1
+     88_02=88_02
+   endexp 
+endavatar
+
+avatar  
+  name=Sailor-Blue
+  geometry=sile_sailorbluebl.assbin
+  autolook
+  beginimp  
+    walk=sailor_walk 
+    wait=twaitf_eye 
+    endwait=twaitf_end 
+    run=t_htrun125 
+    fly=t_avflyht02 
+        hover=thover 
+    swim=tswim1 
+    float=tfloat1 
+    jump=sim2_jump01 
+    fall=sim2_fall01 
+    idle=twait1 
+    warp=t_avflyht02 
+  endimp   
+  beginexp 
+  hi=privet1 
+  box1=14_01_box 
+  box2=15_13_box 
+  sexy_twait=sexy_twait 
+  dance1=tdance1 
+  danc_lamb1=tdanc_lamb1 
+  danc3=t_jsclubdancea 
+  twirl=ttwirl1 
+   lady_wait1=tlady_wait1 
+    danc8=avatar_dance1_8z
+    danc9=t5sensualht
+     88_02=88_02 
+   endexp  
+endavatar
+
+avatar  
+  name=Sailor-Red
+  geometry=sile_sailorred.assbin
+  autolook
+  beginimp  
+    walk=sailor_walk 
+    wait=twaitf_eye 
+    endwait=twaitf_end 
+    run=t_htrun125 
+    fly=t_avflyht02 
+        hover=thover 
+    swim=tswim1 
+    float=tfloat1 
+    jump=sim2_jump01 
+    fall=sim2_fall01 
+    idle=twait1 
+    warp=t_avflyht02 
+  endimp   
+  beginexp 
+  hi=privet1 
+  box1=14_01_box 
+  box2=15_13_box 
+  sexy_twait=sexy_twait 
+  dance1=tdance1 
+  danc_lamb1=tdanc_lamb1 
+  danc3=t_jsclubdancea 
+  danc4=sailoroptrav 
+  danc5=aw4d_tath030b
+  gor=120_02_gorilla
+  twirl=ttwirl1 
+   lady_wait1=tlady_wait1 
+    danc8=avatar_dance1_8z
+    danc9=t5sensualht
+     88_02=88_02 
+   endexp  
+endavatar
+
+avatar 
+  name=Sailor-Santa
+  geometry=sile_santasailor.assbin
+  autolook
+  beginimp 
+    walk=sailor_walk
+    wait=tvstwaitfemhtbf07b
+    endwait=tvstwaitfemhtbf07b
+    run=t_htrun125
+    fly=t_avflyht02
+        hover=thover
+    swim=tswim1
+    float=tfloat1
+    jump=sim2_jump01
+    fall=sim2_fall01
+    idle=tvstwaitfemhtbf10
+    warp=t_avflyht02
+  endimp  
+  beginexp
+  hi=privet1
+group=Club
+danc2=obl_danc_2
+danc2a=obl_danc_2a
+danc3=obl_danc_3
+danc7=obl_danc_7
+danc8=obl_danc_8
+danc13=obl_danc_13
+group=Dance
+danc_aero=obl_danc_aero
+dance_alizee=obl_dance_alizee
+dance_oriz=obl_dance_oriz
+dance_seph1=obl_dance_seph1
+dance_sexy1=obl_dance_sexy1
+dance_d1=obl_dance_d1
+dance_h180=obl_dance_h180
+dance_w2=obl_dance_w2
+group=Dance2
+dance_kick=obl_dance_kick
+dance_round=obl_dance_round
+dance_round2=obl_dance_round2
+dance_ru=obl_dance_ru
+dance_tulup=obl_dance_tulup
+sexy_lap1=obl_sexy_lap1
+sing_sv1=obl_sing_sv1
+group=Disco
+dance_c1=obl_dance_c1
+dance_d6=obl_dance_d6
+dance_n01=obl_dance_n01
+dance_n04=obl_dance_n04
+dance_n10=obl_dance_n10
+dance_n11=obl_dance_n11
+dance_n14=obl_dance_n14
+group=Others
+kungfu=fl_f3kungfu
+robot=fl_f3robot
+group=
+  twirl=ttwirl1
+    danc8=avatar_dance1_8z
+    danc9=t5sensualht
+  danc4=sailoroptrav
+  danc3=t_jsclubdancea
+  hi1=privet_turn-3d
+  box1=14_01_box
+  box2=15_13_box
+  sexy_twait=sexy_twait
+  dance1=tdance1
+  danc_lamb1=tdanc_lamb1
+  danc5=aw4d_tath030b
+  makarena=tmamacarenahtybf
+  gor=120_02_gorilla
+  parkur=90_29_sqsnce
+   lady_wait1=tlady_wait1
+     88_02=88_02
+   endexp 
+endavatar
+
+avatar  
+  name=Sailor_sweem
+  geometry=sile_sweemsailor.assbin
+  autolook
+  beginimp  
+    walk=sailor_walk 
+    wait=twaitf_eye 
+    endwait=twaitf_end 
+    run=t_htrun125 
+    fly=t_avflyht02 
+        hover=thover 
+    swim=tswim1 
+    float=tfloat1 
+    jump=sim2_jump01 
+    fall=sim2_fall01 
+    idle=twait1 
+    warp=t_avflyht02 
+  endimp   
+  beginexp 
+  hi=privet1 
+  box1=14_01_box 
+  box2=15_13_box 
+  sexy_twait=sexy_twait 
+  dance1=tdance1 
+  danc_lamb1=tdanc_lamb1 
+  danc3=t_jsclubdancea 
+  twirl=ttwirl1 
+   lady_wait1=tlady_wait1 
+    danc8=avatar_dance1_8z
+    danc9=t5sensualht
+     88_02=88_02 
+   endexp  
+endavatar
+
+avatar  
+  name=Sailor-Geisha
+  geometry=sile_sailor_geisha.assbin
+  autolook
+  beginimp  
+    walk=sailor_walk 
+    wait=twaitf_eye 
+    endwait=twaitf_end 
+    run=t_htrun125 
+    fly=t_avflyht02 
+        hover=thover 
+    swim=tswim1 
+    float=tfloat1 
+    jump=sim2_jump01 
+    fall=sim2_fall01 
+    idle=twait1 
+    warp=t_avflyht02 
+  endimp   
+  beginexp 
+  hi=privet1 
+  box1=14_01_box 
+  box2=15_13_box 
+  sexy_twait=sexy_twait 
+  dance1=tdance1 
+  danc_lamb1=tdanc_lamb1 
+  danc3=t_jsclubdancea 
+  danc4=sailoroptrav 
+  danc5=aw4d_tath030b
+  gor=120_02_gorilla
+  twirl=ttwirl1 
+   lady_wait1=tlady_wait1 
+    danc8=avatar_dance1_8z
+    danc9=t5sensualht
+     88_02=88_02 
+   endexp  
+endavatar
+
+avatar
+name=Classic Avatars 
+endavatar
+
+avatar 
+  name=MrTourist 
+  geometry=male.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat 
+    walk=swalk 
+    idle=gray02
+    wait=gray02 
+    endwait=gray07 
+    slide1=slidelow
+    slide2=slidehigh 
+  endimp 
+  beginexp 
+    turn=qturn
+    wave=swave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+   endexp 
+endavatar
+
+avatar 
+  name=MsTourist 
+  geometry=female.rwx 
+  autowalk 
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=shanub01
+    idle=hotep02 
+    wait=hotep02 
+    endwait=shwaiten
+    slide1=slidelow
+    slide2=slidehigh 
+  endimp 
+  beginexp
+    turn=qturn 
+    wave=hotep05 
+    camera=haadjust
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+   endexp 
+endavatar 
+
+avatar 
+  name=CY 
+  geometry=cy.rwx
+endavatar
+ 
+avatar 
+  name=Lori 
+  geometry=lori.rwx
+  autowalk 
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat 
+    walk=swalk 
+    idle=barbra02
+    wait=barbra02 
+    endwait=bawaiten
+    slide1=slidelow
+    slide2=slidehigh 
+  endimp 
+  beginexp 
+    turn=qturn
+    happy=shappy 
+    angry=sangry 
+    wave=swave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar 
+ 
+avatar
+  name=James
+  geometry=vjames.rwx
+  autowalk
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkm
+    idle=qwait5
+    wait=qwait5
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappym
+    angry=qangrym
+    wave=qwave
+    jump=qjump
+    fight=qfightm
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance5
+  endexp
+endavatar
+ 
+avatar 
+  name=butch 
+  geometry=butch.rwx 
+  autowalk
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=butch01 
+    idle=butch02 
+    wait=butch02 
+    endwait=buwaiten
+    slide1=slidelow
+    slide2=slidehigh 
+  endimp 
+  beginexp 
+    turn=qturn
+    happy=shappy 
+    angry=sangry 
+    wave=swave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar 
+ 
+avatar
+  name=Virgil
+  geometry=vvirgil.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkm
+    idle=qwait2
+    wait=qwait2
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappym
+    angry=qangrym
+    wave=qwave
+    jump=qjump 
+    fight=qfightm
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp
+endavatar
+ 
+avatar
+  name=Rick
+  geometry=vrick.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkm
+    idle=qwait4
+    wait=qwait4
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappym
+    angry=qangrym
+    wave=qwave
+    jump=qjump
+    fight=qfightm
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance4
+  endexp
+endavatar
+ 
+avatar 
+  name=dredd 
+  geometry=dredd.rwx 
+  autowalk  
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=dredd01
+    idle=dredd02  
+    wait=dredd02 
+    endwait=drwaiten 
+    slide1=slidelow
+    slide2=slidehigh
+  endimp 
+  beginexp
+    turn=qturn 
+    happy=shappy 
+    angry=sangry 
+    wave=swave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar 
+ 
+avatar 
+  name=harold 
+  geometry=harold.rwx 
+  autowalk  
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=harold1
+    idle=hawait 
+    wait=hawait 
+    endwait=hawaiten 
+    endwave=hawaven
+    slide1=slidelow
+    slide2=slidehigh 
+  endimp 
+  beginexp
+    turn=qturn 
+    happy=shappy 
+    angry=sangry 
+    wave=swave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+   endexp 
+endavatar 
+ 
+avatar 
+  name=helmut 
+  geometry=helmut.rwx 
+  autowalk  
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=helmut01
+    idle=helmut02  
+    wait=helmut02 
+    endwait=hwaiten 
+    slide1=slidelow
+    slide2=slidehigh
+  endimp 
+  beginexp
+    turn=qturn 
+    happy=helmut03 
+    angry=helmut04 
+    wave=helmut05
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar 
+ 
+avatar 
+  name=hotep 
+  geometry=hotep.rwx 
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=hotep01
+    idle=hotep02 
+    wait=hotep02 
+    endwait=howaiten
+    slide1=slidelow
+    slide2=slidehigh 
+  endimp 
+  beginexp
+    turn=qturn 
+    happy=hotep03 
+    angry=hotep04 
+    wave=hotep05 
+    look=holook
+    D1=qegyptian
+    D2=maca
+    D3=qjoy1
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar 
+ 
+avatar
+  name=Aaron
+  geometry=vaaron.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkm
+    idle=qwait6
+    wait=qwait6
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappym
+    angry=qangrym
+    wave=qwave
+    jump=qjump
+    fight=qfightm
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance6
+  endexp
+endavatar
+ 
+avatar
+  name=Ken
+  geometry=vken.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkm
+    idle=qwait1
+    wait=qwait1
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappym
+    angry=qangrym
+    wave=qwave
+    jump=qjump
+    fight=qfightm
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance1
+  endexp
+endavatar
+ 
+avatar 
+  name=Jenna 
+  geometry=jenna.rwx
+  autowalk  
+  autolook 
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=shanub01
+    idle=shanub02 
+    wait=shanub02 
+    endwait=shwaiten
+    slide1=slidelow
+    slide2=slidehigh 
+  endimp 
+  beginexp
+    turn=qturn 
+    happy=shappy 
+    angry=sangry 
+    wave=swave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar 
+ 
+avatar 
+  name=shanubia 
+  geometry=shanubia.rwx
+  autowalk  
+  autolook 
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=shanub01
+    idle=shanub02 
+    wait=shanub02 
+    endwait=shwaiten
+    slide1=slidelow
+    slide2=slidehigh 
+  endimp 
+  beginexp
+    turn=qturn 
+    happy=shappy 
+    angry=sangry 
+    wave=swave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar 
+ 
+avatar 
+  name=shred 
+  geometry=shred.rwx 
+  autowalk  
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat 
+    walk=shred
+    idle=lswaitst
+    wait=lswaitst 
+    endwait=lswaiten 
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar 
+ 
+avatar 
+  name=Tanya 
+  geometry=tanya.rwx 
+  autowalk  
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=shanub01
+    idle=shanub02 
+    wait=shanub02 
+    endwait=shwaiten
+    slide1=slidelow
+    slide2=slidehigh 
+  endimp 
+  beginexp 
+    turn=qturn
+    happy=shappy 
+    angry=sangry 
+    wave=swave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl 
+  endexp 
+endavatar 
+ 
+avatar
+  name=Cedric
+  geometry=cedric.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=buwalk
+    idle=buwait
+    wait=buwait
+    endwait=buwaiten
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    angry=qangryf
+    happy=buhappy
+    look=bulook
+    shove=bupunch
+    fight=qfightf
+    wave=buwave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp
+endavatar
+ 
+avatar 
+  name=Gray 
+  geometry=gray.rwx
+  autowalk  
+  autolook 
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=gray01
+    idle=gray02 
+    wait=gray02 
+    endwait=gray07 
+    endwave=gray06 
+    slide1=slidelow
+    slide2=slidehigh
+  endimp 
+  beginexp 
+    turn=qturn
+    happy=gray03 
+    angry=gray04 
+    wave=gray05
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+   endexp 
+endavatar 
+ 
+avatar
+  name=Vanessa
+  geometry=vvanessa.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkf
+    idle=qwait2
+    wait=qwait2	
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappyf
+    angry=qangryf
+    wave=qwave
+    jump=qjump 
+    fight=qfightf
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp
+endavatar
+ 
+avatar 
+  name=birde 
+  geometry=birde.rwx
+  autolook 
+  beginimp
+    walk=brdfly
+    idle=brdwait 
+    wait=brdwait 
+    fly=brdfly 
+  endimp 
+  beginexp 
+    turn=qturn
+    flap=brdfly 
+  endexp 
+endavatar  
+ 
+avatar
+  name=Sarah
+  geometry=vsarah.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkf
+    idle=qwait2
+    wait=qwait2
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappyf
+    angry=qangryf
+    wave=qwave
+    jump=qjump 
+    fight=qfightf
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance7
+  endexp
+endavatar
+ 
+avatar
+  name=Rachel
+  geometry=vrachel.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkf
+    idle=qwait3  
+    wait=qwait3
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappyf
+    angry=qangryf
+    wave=qwave
+    jump=qjump 
+    fight=qfightf
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance4
+  endexp
+endavatar
+ 
+avatar
+  name=Shredd
+  geometry=vshredd.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkm
+    idle=qwait3
+    wait=qwait3
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappym
+    angry=qangrym
+    wave=qwave
+    jump=qjump
+    fight=qfightm
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance7
+  endexp
+endavatar
+ 
+avatar 
+  name=willy 
+  geometry=willy.rwx
+  autowalk  
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=willy01
+    idle=willy02
+    wait=willy02 
+    endwait=lwwaiten 
+    slide1=slidelow
+    slide2=slidehigh
+  endimp 
+  beginexp 
+    turn=qturn
+    happy=willy03 
+    angry=willy04 
+    wave=willy05
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar 
+ 
+avatar
+  name=Alicia
+  geometry=valicia.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkf
+    idle=qwait4
+    wait=qwait4
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappyf
+    angry=qangryf
+    wave=qwave
+    jump=qjump
+    fight=qfightf
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance6
+  endexp
+endavatar
+
+avatar
+  name=Becca
+  geometry=vbecca.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkf
+    idle=qwait7  
+    wait=qwait7     
+   endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappyf
+    angry=qangryf
+    wave=qwave
+    jump=qjump 
+    fight=qfightf
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance3
+  endexp
+endavatar
+
+avatar
+  name=Kim
+  geometry=vkim.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=qwalkf
+    idle=qwait1
+    wait=qwait1
+    endwait=qendwait
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    happy=qhappyf
+    angry=qangryf
+    wave=qwave
+    jump=qjump
+    fight=qfightf
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+    D6=qdance1
+  endexp
+endavatar
+
+avatar
+  name=bike
+  geometry=bike.rwx
+  beginimp
+    walk=qblink
+    idle=balookf
+    wait=balookf
+    endwait=qwait4
+  endimp
+  beginexp
+    turn=qturn
+    angry=bupunch
+    happy=bupoint
+    angry=qfightf 
+    fall=casleep
+  endexp
+endavatar
+
+avatar
+  name=Morjay
+  geometry=rj.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=buwalk
+    idle=buwait
+    wait=buwait
+    endwait=buwaiten
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    angry=qangryf
+    happy=buhappy
+    look=bulook
+    point=bupoint
+    fight=qfightm
+    wave=qwave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp
+endavatar
+
+avatar 
+  name=Todd 
+  geometry=rick.rwx
+  autowalk  
+  autolook
+  beginimp 
+    fly=qfly2
+    float=qfloat
+    walk=swalk
+    idle=barbra02  
+    wait=barbra02 
+    endwait=bawaiten 
+    slide1=slidelow
+    slide2=slidehigh
+  endimp 
+  beginexp 
+    turn=qturn
+    happy=shappy 
+    angry=sangry 
+    wave=swave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp 
+endavatar  
+ 
+avatar
+  name=Philippe
+  geometry=philippe.rwx
+  autowalk  
+  autolook
+  beginimp
+    fly=qfly2
+    float=qfloat
+    walk=buwalk
+    idle=buwait
+    wait=buwait
+    endwait=buwaiten
+    slide1=slidelow
+    slide2=slidehigh
+  endimp
+  beginexp
+    turn=qturn
+    angry=qangryf
+    happy=buhappy
+    look=bulook
+    shove=bupunch
+    fight=qfightf
+    wave=buwave
+    D1=qjoy1
+    D2=maca
+    D3=qegyptian
+    D4=t_dance01
+    D5=t_twirl
+  endexp
+endavatar

@@ -1,0 +1,25 @@
+modelbegin
+
+clumpbegin
+color 0.000000 0.000000 0.000000
+surface 0.000000 0.000000 0.000000
+opacity 1.000000
+lightsampling facet
+geometrysampling solid
+texturemodes foreshorten
+materialmodes null
+texture null
+
+addhint editable
+axisalignment zorienty
+
+vertex	-0.0038	0.0000	0.0000	UV	0.0000	1.0000
+vertex	0.0038	0.0000	0.0000	UV	1.0000	1.0000
+vertex	0.0028	0.0156	0.0000	UV	1.0000	0.0000
+vertex	-0.0028	0.0156	0.0000	UV	0.0000	0.0000
+
+
+quad	1	2	3	4
+clumpend
+
+modelend

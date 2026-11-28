@@ -1,0 +1,55 @@
+modelbegin
+transformbegin
+identity
+jointtransformbegin
+identityjoint
+clumpbegin
+color 0.000000 0.000000 0.000000
+surface 0.000000 0.000000 0.000000
+opacity 1.000000
+lightsampling facet
+geometrysampling solid
+texturemodes lit
+materialmodes null
+texture null
+
+addhint editable
+
+vertex  -0.5005 -0.0001 -0.5005 uv 2.0000 1.0000
+vertex   0.0000  0.0076  0.5005 uv 1.0056 0.0000
+vertex  -0.1738  0.0076  0.5005 uv 1.5000 0.0000
+vertex  -0.1738  0.0076 -0.5005 uv 1.5000 1.0000
+vertex   0.0000  0.0076 -0.5005 uv 1.0056 1.0000
+vertex  -0.3057  0.0586  0.5005 uv 1.7500 0.0000
+vertex  -0.5005 -0.0001  0.5005 uv 2.0000 0.0000
+vertex  -0.3057  0.0586 -0.5005 uv 1.7500 1.0000
+vertex  -0.2429  0.0502  0.5005 uv 1.6250 0.0000
+vertex  -0.2429  0.0502 -0.5005 uv 1.6250 1.0000
+vertex   0.5005 -0.0001  0.5005 uv 2.0000 1.0000
+vertex   0.0000  0.0076 -0.5005 uv 1.0056 0.0000
+vertex   0.1738  0.0076 -0.5005 uv 1.5000 0.0000
+vertex   0.1738  0.0076  0.5005 uv 1.5000 1.0000
+vertex   0.0000  0.0076  0.5005 uv 1.0056 1.0000
+vertex   0.3057  0.0586 -0.5005 uv 1.7500 0.0000
+vertex   0.5005 -0.0001 -0.5005 uv 2.0000 0.0000
+vertex   0.3057  0.0586  0.5005 uv 1.7500 1.0000
+vertex   0.2429  0.0502 -0.5005 uv 1.6250 0.0000
+vertex   0.2429  0.0502  0.5005 uv 1.6250 1.0000
+
+color 0.812500 0.812500 0.812500
+ambient 0.500000
+diffuse 0.300000
+addtexturemode foreshorten
+texture hrock12
+quad 8 1 7 6
+quad 5 4 3 2
+quad 9 3 4 10
+quad 10 8 6 9
+quad 18 11 17 16
+quad 15 14 13 12
+quad 19 13 14 20
+quad 20 18 16 19
+clumpend
+jointtransformend
+transformend
+modelend

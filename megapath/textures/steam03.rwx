@@ -1,0 +1,13 @@
+ModelBegin
+  ClumpBegin
+AxisAlignment ZOrientY      
+    Vertex -1 5 0 UV 0 0
+    Vertex -1 0 0 UV 0 1
+    Vertex 1 0 0 UV 1 1
+    Vertex 1 5 0 UV 1 0   
+    Surface 1 0 0
+    texturemode foreshorten
+    texture null
+    Quad 1 2 3 4 
+  ClumpEnd
+ModelEnd
